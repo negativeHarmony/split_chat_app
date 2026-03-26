@@ -1,0 +1,71 @@
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+virt/
+venv/
+.env/
+
+# Django
+api/db.sqlite3
+api/media/
+
+# =========================
+# Node / React Native / Expo
+# =========================
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+app/expo-env.d.ts
+
+# Native build output
+app/ios/
+app/android/
+app/.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+app/.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# TypeScript
+*.tsbuildinfo
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+*.pem
+
+# Redis
+dump.rdb
+
+# Cursor
+.cursor/
